@@ -1,0 +1,25 @@
+# Core ML libraries
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0  # Опціонально (для красивих графіків)
+
+# Data processing
+pandas>=2.0.0
+Pillow>=10.0.0
+opencv-python>=4.8.0  # Опціонально
+
+# Utilities
+tqdm>=4.65.0
+
+# Jupyter (для notebooks)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Kaggle API (для завантаження датасету)
+kaggle>=1.5.0  # Опціонально
+
